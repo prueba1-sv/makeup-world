@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Beauty | Marcas de Maquillaje de Alta Gama</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#faf7f8;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#111;
+            color:white;
+            padding:20px 0;
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+
+        header h1{
+            text-align:center;
+            letter-spacing:2px;
+        }
+
+        nav{
+            text-align:center;
+            margin-top:15px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#d4af37;
+        }
+
+        .hero{
+            background:linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+            url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1400&q=80");
+            background-size:cover;
+            background-position:center;
+            height:500px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero h2{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero p{
+            font-size:20px;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        section h2{
+            text-align:center;
+            color:#b8860b;
+            margin-bottom:35px;
+            font-size:35px;
+        }
+
+        .marcas{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:25px;
+        }
+
+        .card{
+            width:300px;
+            background:white;
+            border-radius:12px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,.15);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            text-align:center;
+            padding:15px;
+            color:#b8860b;
+        }
+
+        .card p{
+            padding:0 18px 20px;
+            text-align:justify;
+        }
+
+        .productos{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .producto{
+            background:white;
+            padding:20px;
+            text-align:center;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,.15);
+        }
+
+        .producto img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+            border-radius:10px;
+            margin-bottom:15px;
+        }
+
+        .boton{
+            display:inline-block;
+            margin-top:20px;
+            background:#b8860b;
+            color:white;
+            text-decoration:none;
+            padding:12px 25px;
+            border-radius:6px;
+        }
+
+        .boton:hover{
+            background:#8b6508;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        @media(max-width:768px){
+
+            .hero h2{
+                font-size:35px;
+            }
+
+            nav a{
+                display:block;
+                margin:10px 0;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+<h1>LUXURY BEAUTY</h1>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#marcas">Marcas</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<div>
+<h2>Maquillaje de Alta Gama</h2>
+<p>Elegancia, innovación y belleza en las marcas más prestigiosas del mundo.</p>
+</div>
+
+</section>
+
+<section id="marcas">
+
+<h2>Marcas Destacadas</h2>
+
+<div class="marcas">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80" alt="Dior Makeup">
+<h3>Dior Beauty</h3>
+<p>
+Reconocida por su maquillaje elegante y sofisticado, Dior ofrece bases,
+labiales y paletas con acabados de lujo y excelente duración.
+</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?auto=format&fit=crop&w=600&q=80" alt="Chanel Makeup">
+<h3>Chanel Beauty</h3>
+<p>
+La línea de maquillaje Chanel combina glamour, calidad y fórmulas de alto
+rendimiento para un acabado impecable.
+</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80" alt="Charlotte Tilbury">
+<h3>Charlotte Tilbury</h3>
+<p>
+Una de las marcas favoritas de maquilladores profesionales gracias a sus
+productos luminosos y de acabado natural.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="productos">
+
+<h2>Productos Icónicos</h2>
+
+<div class="productos">
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1583241800698-9d8f91c0f0db?auto=format&fit=crop&w=600&q=80" alt="Base de maquillaje">
+<h3>Base de Maquillaje</h3>
+<p>Acabado natural, cobertura uniforme y larga duración.</p>
+</div>
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80" alt="Labial">
+<h3>Labial Premium</h3>
+<p>Colores intensos con textura cremosa e hidratante.</p>
+</div>
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" alt="Paleta de sombras">
+<h3>Paleta de Sombras</h3>
+<p>Tonos versátiles con alta pigmentación para cualquier ocasión.</p>
+</div>
+
+<div class="producto">
+<img src="https://images.unsplash.com/photo-1625093742435-6fa192b6fb17?auto=format&fit=crop&w=600&q=80" alt="Brochas de maquillaje">
+<h3>Brochas Profesionales</h3>
+<p>Herramientas de alta calidad para lograr un maquillaje perfecto.</p>
+</div>
+
+</div>
+
+<div style="text-align:center;">
+<a class="boton" href="https://www.sephora.com" target="_blank">
+Descubrir más productos
+</a>
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p style="text-align:center; max-width:800px; margin:auto;">
+¿Te apasiona el maquillaje de lujo? Visita las páginas oficiales de las marcas,
+descubre nuevos lanzamientos y encuentra los productos ideales para tu rutina de belleza.
+</p>
+
+<div style="text-align:center;">
+<br>
+<a class="boton" href="https://www.dior.com" target="_blank">Dior Beauty</a>
+<a class="boton" href="https://www.chanel.com" target="_blank">Chanel Beauty</a>
+<a class="boton" href="https://www.charlottetilbury.com" target="_blank">Charlotte Tilbury</a>
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Luxury Beauty | Página Web One Page sobre Marcas de Maquillaje de Alta Gama</p>
+
+</footer>
+
+</body>
+</html>
